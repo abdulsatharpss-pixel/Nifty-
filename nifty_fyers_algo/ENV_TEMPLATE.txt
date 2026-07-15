@@ -1,0 +1,24 @@
+# Copy these values into a file named .env in your project root.
+# Example commands:
+#   cp ENV_TEMPLATE.txt .env
+#   nano .env
+
+# FYERS
+FYERS_CLIENT_ID=YOUR_APP_ID-100
+FYERS_SECRET_KEY=YOUR_SECRET_KEY
+FYERS_REDIRECT_URI=https://127.0.0.1:5000/callback
+
+# TELEGRAM NOTIFICATIONS
+# Create bot with @BotFather, then get chat_id from @userinfobot or getUpdates.
+TELEGRAM_ENABLED=false
+TELEGRAM_BOT_TOKEN=YOUR_TELEGRAM_BOT_TOKEN
+TELEGRAM_CHAT_ID=YOUR_TELEGRAM_CHAT_ID
+TELEGRAM_PARSE_MODE=HTML
+TELEGRAM_NOTIFY_NO_SIGNAL=false
+
+# EMERGENCY KILL SWITCH
+# If true, scanner blocks new entries and exits open positions.
+KILL_SWITCH=false
+
+# LIVE mode is controlled only from config/dashboard mode selection.
+# No extra LIVE_ORDER_UNLOCK confirmation is required.
